@@ -11,7 +11,7 @@ This project is a RESTful API built with Express that provides user profile info
 
 1. Clone the repository:
    ```
-   git clone https://github.com/Zainab-Obitayo/express-cat-profile-api.git
+   git clone https://github.com/Zainab-Obitayo/stage_zero.git
    ```
 
 2. Navigate to the project directory:
